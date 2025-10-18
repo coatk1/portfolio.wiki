@@ -5,7 +5,7 @@ A portfolio of professional projects
 
 * **Description**: Designed and developed, a custom Python library enabling data scientists across the Intelligence Community (IC) to efficiently query and standardize data retrieval from multiple APIs and web sources. This project addresses widespread code redundancy by providing a unified, modular framework where each agency’s API is encapsulated as a Python class with endpoint-specific query methods.
 * **Technologies Used**: Python, pandas, beautifulsoup4, lxml, pypdf2, pytest
-* **Impact**: Deployed via Jenkins to an internal Anaconda Enterprise repository; adopted by multiple IC teams with over 50 downloads, improving efficiency, consistency, and collaboration in data analysis.
+* **Impact**: Deployed via Jenkins to an internal Anaconda Enterprise repository; adopted by multiple IC teams with over 80 downloads, improving efficiency, consistency, and collaboration in data analysis.
 
 ## Python Certificate Request Library (August 2023 – Present)
 
