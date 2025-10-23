@@ -5,13 +5,13 @@ A portfolio of professional projects
 
 * **Description**: Designed and developed, a custom Python library enabling data scientists across the Intelligence Community (IC) to efficiently query and standardize data retrieval from multiple APIs and web sources. This project addresses widespread code redundancy by providing a unified, modular framework where each agency’s API is encapsulated as a Python class with endpoint-specific query methods.
 * **Technologies Used**: Python, pandas, beautifulsoup4, lxml, pypdf2, pytest
-* **Impact**: Deployed via Jenkins to an internal Anaconda Enterprise repository; adopted by multiple IC teams with over 80 downloads, improving efficiency, consistency, and collaboration in data analysis.
+* **Impact**: Deployed via Jenkins to an internal Anaconda Enterprise repository; adopted by multiple IC teams with over 250 downloads, improving efficiency, consistency, and collaboration in data analysis.
 
 ## Python Request Library for User Certificates API Requests (August 2023 – Present)
 
 * **Description**: Developed a custom Python library enabling data scientists across the Intelligence Community (IC) to seamlessly use system certificates for secure API and web requests. Standardizes and streamline authentication with diverse internal APIs, addressing the inefficiency and inconsistency of managing user certificates.
 * **Technologies Used**: Python, pyopenssl, requests, urllib3, pytest
-* **Impact**: Packaged and deployed via Jenkins to an internal Anaconda Enterprise repository; installed by over 200 users, supporting other Python libraries, projects, and IC teams.
+* **Impact**: Packaged and deployed via Jenkins to an internal Anaconda Enterprise repository with over 800 downloads, supporting other Python libraries, projects, and IC teams.
 
 ## Attack Database Text Classification (May 2025 – June 2025)
 
