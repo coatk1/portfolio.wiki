@@ -23,7 +23,7 @@ A portfolio of professional projects
 
 * **Description**: Developed an NLP system to extract entities from internal intelligence reports, identify groups of interest, and quantify co-occurrences with encrypted mobile applications. Provided a standardized, accurate method to detect mentions of encrypted apps in reporting and reduces false positives caused by ambiguous terms (e.g., Signal, Session, Conversation).
 * **Technologies Used**: Python, pandas, regex, beautifulsoup4, spaCy, scikit-learn, transformers, PyTorch, matplotlib, seaborn
-* **Impact**: Implemented a dual-head BERT-cased model—token classification for locating application mentions within sentences and pooled (binary) classification for sentence-level detection. Combined with spaCy-based entity recognition and regex matching within a 25-token window. Generated Excel outputs with co-occurrence counts and pivot tables for reporting. Produced structured datasets feeding into 2023–2024 production reports, supporting congressionally mandated analyses of groups of interest communications via encrypted applications.
+* **Impact**: Implemented a dual-head BERT-cased model—token classification for locating application mentions within sentences and pooled (binary) classification for sentence-level detection. Combined with spaCy-based entity recognition and regex matching within a 25-token window. Generated Excel outputs with co-occurrence counts and pivot tables for reporting. Produced structured datasets feeding into a 2023–2024 production report, supporting the analysis of groups of interest communications via encrypted applications. Written a Technical Analysis Report of our findings and technical methodology.
 
 ## Finance Ledger (February 2023 – December 2024)
 
